@@ -1,0 +1,13 @@
+﻿namespace Homework22_1__ASP.NET_Docker.Models
+{
+    public class ListEntity
+    {
+        public int Id { get; set; }
+        public int BoardId { get; set; }
+        public string Title { get; set; } = null!;
+        public int Position { get; set; }
+
+        public Board? Board { get; set; }
+        public List<Card> Cards { get; set; } = new();
+    }
+}

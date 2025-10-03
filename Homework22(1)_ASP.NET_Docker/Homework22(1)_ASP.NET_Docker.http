@@ -1,0 +1,6 @@
+@Homework22_1__ASP.NET_Docker_HostAddress = http://localhost:5229
+
+GET {{Homework22_1__ASP.NET_Docker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
